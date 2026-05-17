@@ -1,0 +1,11 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers WordPress sensibles
+wp-config.php
+*.log
+
+# Dossiers inutiles
+node_modules/
+.cache/
